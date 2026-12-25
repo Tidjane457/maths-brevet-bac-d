@@ -6,4 +6,4 @@
 :HL["/maths-brevet-bac-d/_next/static/media/xecole.p.025sagw3gxu7o.ttf","font",{"crossOrigin":"","type":"font/ttf"}]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":"compte","h":96,"c":"$Q2"}]]
-0:{"b":"SwTjd7zq0_hJDtQTpakvb","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"mTHltcqvoQvsdmnjj_lig","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
