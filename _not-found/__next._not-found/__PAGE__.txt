@@ -1,8 +1,8 @@
 1:"$Sreact.fragment"
-2:"/maths-brevet/_next/static/chunks/117sik4n8laod.js"
+2:"/maths-brevet-bac-d/_next/static/chunks/117sik4n8laod.js"
 3:I[39756,["$2"],"default"]
 4:I[37457,["$2"],"default"]
-5:"/maths-brevet/_next/static/chunks/2-ue40fbvxqhl.js"
+5:"/maths-brevet-bac-d/_next/static/chunks/2-ue40fbvxqhl.js"
 6:I[22016,["$2","$5"],""]
 7:I[22567,["$2"],"default"]
 e:I[97367,["$2"],"OutletBoundary"]
@@ -12,13 +12,13 @@ f:"$Sreact.suspense"
 14:"MetadataBoundary"
 15:I[97367,["$2"],"$14"]
 16:I[27201,["$2"],"IconMark"]
-:HL["/maths-brevet/_next/static/chunks/3d68ff7t14p6l.css","style"]
+:HL["/maths-brevet-bac-d/_next/static/chunks/3d68ff7t14p6l.css","style"]
 9:X
 c:X
 c:C
-d:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","main",null,{"className":"w hero","children":[["$","h1",null,{"children":"Page introuvable"}],["$","p",null,{"children":"Cette leçon n'existe pas."}],["$","$L6",null,{"className":"btn","href":"/","children":"Toutes les leçons"}]]}],[["$","script","script-0",{"src":"/maths-brevet/_next/static/chunks/2-ue40fbvxqhl.js","async":true}]],["$","$Le",null,{"children":["$","$f",null,{"name":"Next.MetadataOutlet","children":"$@10"}]}]]}],"p":"$@11","v":null,"s":"$9"}}]]
+d:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","main",null,{"className":"w hero","children":[["$","h1",null,{"children":"Page introuvable"}],["$","p",null,{"children":"Cette leçon n'existe pas."}],["$","$L6",null,{"className":"btn","href":"/","children":"Toutes les leçons"}]]}],[["$","script","script-0",{"src":"/maths-brevet-bac-d/_next/static/chunks/2-ue40fbvxqhl.js","async":true}]],["$","$Le",null,{"children":["$","$f",null,{"name":"Next.MetadataOutlet","children":"$@10"}]}]]}],"p":"$@11","v":null,"s":"$9"}}]]
 a:[["children",{"s":"/_not-found","h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]]}],"p":"$@b","v":"$c","s":"$9"},"c":"$Qd"}]]
-0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/maths-brevet/_next/static/chunks/3d68ff7t14p6l.css","precedence":"next"}],["$","script","script-0",{"src":"/maths-brevet/_next/static/chunks/117sik4n8laod.js","async":true}]],["$","html",null,{"lang":"fr","className":"AX-gCG_variable -VZatG_variable -r5B3a_variable LPNdua_variable","children":["$","body",null,{"children":[["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}],"notFound":[["$","main",null,{"className":"w hero","children":[["$","h1",null,{"children":"Page introuvable"}],["$","p",null,{"children":"Cette leçon n'existe pas."}],["$","$L6",null,{"className":"btn","href":"/","children":"Toutes les leçons"}]]}],[]]}],["$","$L7",null,{}]]}]}]]}],"p":"$@8","v":null,"s":"$9"},"c":"$Qa"},"h":{"r":["$","$1","h",{"children":[["$","meta",null,{"name":"robots","content":"noindex"}],["$","$L13",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L15",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$f",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Maths Brevet et Bac D"}],["$","meta","1",{"name":"description","content":"Révise les maths du brevet mauritanien (4e année collège) et du bac D : une voix explique chaque étape pendant que le calcul s'écrit au tableau."}],["$","link","2",{"rel":"icon","href":"/maths-brevet/icon.svg?icon.3fs29z3gb08ht.svg","sizes":"any","type":"image/svg+xml"}],["$","$L16","3",{}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@17","v":null,"s":"$9"}},"u":"$@18","b":"FBE76_IAaIr_gEs6JrvE8"}
+0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/maths-brevet-bac-d/_next/static/chunks/3d68ff7t14p6l.css","precedence":"next"}],["$","script","script-0",{"src":"/maths-brevet-bac-d/_next/static/chunks/117sik4n8laod.js","async":true}]],["$","html",null,{"lang":"fr","className":"AX-gCG_variable -VZatG_variable -r5B3a_variable LPNdua_variable","children":["$","body",null,{"children":[["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}],"notFound":[["$","main",null,{"className":"w hero","children":[["$","h1",null,{"children":"Page introuvable"}],["$","p",null,{"children":"Cette leçon n'existe pas."}],["$","$L6",null,{"className":"btn","href":"/","children":"Toutes les leçons"}]]}],[]]}],["$","$L7",null,{}]]}]}]]}],"p":"$@8","v":null,"s":"$9"},"c":"$Qa"},"h":{"r":["$","$1","h",{"children":[["$","meta",null,{"name":"robots","content":"noindex"}],["$","$L13",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L15",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$f",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Maths Brevet et Bac D"}],["$","meta","1",{"name":"description","content":"Révise les maths du brevet mauritanien (4e année collège) et du bac D : une voix explique chaque étape pendant que le calcul s'écrit au tableau."}],["$","link","2",{"rel":"icon","href":"/maths-brevet-bac-d/icon.svg?icon.3fs29z3gb08ht.svg","sizes":"any","type":"image/svg+xml"}],["$","$L16","3",{}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@17","v":null,"s":"$9"}},"u":"$@18","b":"6wqByG7of2LzrRyyHhg5C"}
 10:null
 9:300
 18:true
