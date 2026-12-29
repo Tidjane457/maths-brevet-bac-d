@@ -1,4 +1,4 @@
 :HL["/maths-brevet-bac-d/_next/static/chunks/1r9nw_r4du83j.css","style"]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":"/_not-found","h":96,"c":"$Q2"}]]
-0:{"b":"g6mNyiJ7iYxwX4g98N-_s","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"1sT8tLwOwkuVSaf0_zj8J","t":{"t":{"s":"","h":80,"c":"$Q1"}}}

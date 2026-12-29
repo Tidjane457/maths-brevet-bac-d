@@ -5,4 +5,4 @@
 :HL["/maths-brevet-bac-d/_next/static/media/84be814e0472ff9b-s.p.01npz8736q7k4.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 :HL["/maths-brevet-bac-d/_next/static/media/xecole.p.3xkb9athfpat0.ttf","font",{"crossOrigin":"","type":"font/ttf"}]
 1:[["children",{"s":"__PAGE__","h":160}]]
-0:{"b":"g6mNyiJ7iYxwX4g98N-_s","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"1sT8tLwOwkuVSaf0_zj8J","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
